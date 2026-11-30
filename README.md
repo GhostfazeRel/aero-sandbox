@@ -15,7 +15,7 @@ Get the latest file from **[Releases](../../releases/latest)**.
 | System | File | Status |
 |---|---|---|
 | Linux (x64) | `AeroSandbox-<version>-linux-x64` | Available |
-| Windows | - | Coming later |
+| Windows | `AeroSandbox-<version>-win-x64.exe` | Coming soon (planned for the next version) |
 
 ## Run on Linux
 
@@ -26,7 +26,15 @@ Get the latest file from **[Releases](../../releases/latest)**.
 
 3. Double-click it, or run `./AeroSandbox-*-linux-x64`.
 
-Nothing else to install: the file includes everything it needs. On first start it measures your PC for a couple of seconds and picks the best grid size, then shows a short tips panel.
+Nothing else to install: the file includes everything it needs. On first start (and once after updating) it measures your PC for a couple of seconds and picks the best grid size, then shows a short tips panel.
+
+## What's new in 0.3
+
+- Much faster simulation: new pressure solver, so bigger grids run at 60 fps (Auto now picks up to 720x600).
+- More accurate flow and lift/drag numbers than 0.2.
+- Almost no CPU use while paused or minimised.
+- Smoother drawing: the picture is drawn at your screen's real resolution.
+- Fix: the flow no longer blows up while you drag a part around.
 
 ## What you can do
 
