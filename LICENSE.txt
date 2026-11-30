@@ -1,0 +1,12 @@
+AeroSandbox
+Copyright (c) 2026 GhostfazeRel. All rights reserved.
+
+You may download and use the AeroSandbox release files for free, for any
+personal, educational or commercial purpose.
+
+You may not sell, redistribute, modify, decompile or reverse engineer the
+release files without written permission.
+
+The software is provided "as is", without warranty of any kind. In no event
+shall the author be liable for any claim, damages or other liability arising
+from the use of the software.
